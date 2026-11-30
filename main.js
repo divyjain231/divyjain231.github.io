@@ -25,6 +25,10 @@ function initScrollReveal() {
 }
 initScrollReveal();
 
+document.querySelector('.status-indicator')?.addEventListener('click', () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+});
+
 // --- 3D Scene Setup (The Space Journey) ---
 const container = document.getElementById('canvas-container');
 const scene = new THREE.Scene();

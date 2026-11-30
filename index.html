@@ -162,6 +162,8 @@
             align-items: center;
             gap: 0.8rem;
             cursor: pointer;
+            color: inherit;
+            font: inherit;
             background: rgba(255, 255, 255, 0.05);
             padding: 0.5rem 1rem;
             border-radius: 30px;
@@ -565,10 +567,10 @@
         <!-- Top Navigation -->
         <header class="glass-nav">
             <!-- New Status Indicator Button replacing "DJ." -->
-            <div class="status-indicator" onclick="window.scrollTo({top:0, behavior:'smooth'})">
+            <button type="button" class="status-indicator" aria-label="Scroll to top">
                 <div class="status-dot"></div>
                 <span>Ready to Build</span>
-            </div>
+            </button>
 
             <nav class="nav-links">
                 <a href="#about" class="nav-link">About</a>
